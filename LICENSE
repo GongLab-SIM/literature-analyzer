@@ -1,0 +1,39 @@
+literature-analyzer
+Repository licensing notice
+
+Required Notice: Copyright (c) 2026 literature-analyzer contributors
+
+Software and documentation
+--------------------------
+The rights holders license the following original project materials under
+the PolyForm Noncommercial License 1.0.0, whose unmodified terms are
+incorporated by reference at the following URL.
+
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Covered materials include the source code in code/, prompt templates and
+field definitions in prompts/, original code and explanatory text in
+examples/*.ipynb, requirements.txt, README.md and the original project
+documentation in assets/. The exclusions below apply wherever the
+material appears, including in notebook outputs.
+
+Data and third-party material
+-----------------------------
+Human annotations and saved model outputs supplied with this release,
+including those in data/ and the notebooks, are licensed under Creative
+Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) to the
+extent the rights holders have rights to license them.
+
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Third-party content, including publication titles, abstracts, full texts,
+and files in examples/papers/, remains subject to its own terms. See the
+Example papers table in README.md for article-specific licenses. Third-party
+software dependencies remain under their own licenses.
+
+Other uses
+----------
+For commercial uses outside the applicable license, obtain separate
+permission from the relevant rights holders before use. Contact the
+corresponding author of the paper cited in README.md for licensing
+inquiries. This notice does not limit rights provided by applicable law.
